@@ -1,0 +1,6 @@
+{
+  "name": "CareerTrack",
+  "description": "Smart job and internship application tracker with interview scheduling, reminders, and real-time search analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
