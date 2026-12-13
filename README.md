@@ -202,14 +202,17 @@ curl http://localhost:3000/api/health
 
 ## Screenshots
 
-Add screenshots or an animated walkthrough here before submission. Recommended views:
+### Landing Page
 
-1. Landing page
-2. Dashboard
-3. Applications list and application form
-4. Interview schedule
-5. Analytics
-6. Profile
+![CareerTrack landing page](screenshots/landing.png)
+
+### Dashboard
+
+![CareerTrack dashboard with pipeline metrics and recent applications](screenshots/dashboard.png)
+
+### Application Analytics
+
+![CareerTrack application conversion and trend analytics](screenshots/analytics.png)
 
 ## AI Development Experience - Code0
 
