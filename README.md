@@ -3,7 +3,7 @@
 CareerTrack is a full-stack job application tracker for students and early-career professionals. It helps users organize applications, track interview stages, schedule reminders, maintain a profile and resume, and understand progress through live analytics.
 
 **Live demo:** Add your deployed application URL here  
-**GitHub repository:** Add your public repository URL here
+**GitHub repository:** https://github.com/24ad074-afk/careertrack
 
 ## Features
 
